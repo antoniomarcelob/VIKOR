@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans:
+    "Inter", "SF Pro Text", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-navy-50: #f2f6fb;
+  --color-navy-100: #e2eaf4;
+  --color-navy-200: #c8d6e8;
+  --color-navy-300: #9bb3cf;
+  --color-navy-600: #2c537c;
+  --color-navy-700: #1f4066;
+  --color-navy-800: #163252;
+  --color-navy-900: #0d2540;
+  --color-navy-950: #081a2e;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100dvh;
+  background:
+    radial-gradient(circle at 92% -8%, rgb(13 148 136 / 0.09), transparent 34rem),
+    radial-gradient(circle at 0% 8%, rgb(29 78 216 / 0.045), transparent 28rem),
+    #f8fafc;
+  color: #0f172a;
+  font-family: var(--font-sans);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgb(13 148 136 / 0.18);
+}
+
+:focus-visible {
+  outline-color: #0f766e;
+}
+
+.katex {
+  font-size: 1.04em;
+}
+
+.katex-display {
+  margin: 0;
+  padding: 0.15rem 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.katex-display > .katex {
+  white-space: nowrap;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.table-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

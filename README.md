@@ -2,7 +2,7 @@
 
 Aplicação didática e funcional do método **VIKOR** (VIseKriterijumska Optimizacija I Kompromisno Resenje) construída com Next.js App Router, TypeScript estrito, Tailwind CSS e KaTeX. Todo o cálculo acontece no navegador; não há backend, autenticação nem envio de dados.
 
-O cenário inicial é a **seleção de fornecedores** com três alternativas, três critérios e pesos informados em percentual. A interface recalcula ideais, desvios, S, R, Q, C1, C2 e o conjunto de compromisso em tempo real, mostrando as fórmulas com os valores substituídos.
+A aplicação abre com um exemplo de **seleção de fornecedores** já carregado, que pode ser personalizado. Também é possível iniciar um cenário vazio do zero ou gerenciar e importar cenários. A interface recalcula ideais, desvios, S, R, Q, C1, C2 e o conjunto de compromisso em tempo real, mostrando as fórmulas com os valores substituídos.
 
 ## Como rodar
 

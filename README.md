@@ -6,6 +6,8 @@ Aplicação didática e funcional do método **VIKOR** (VIseKriterijumska Optimi
 
 A aplicação está rodando em produção em [vikor-sad-ufpe.vercel.app](https://vikor-sad-ufpe.vercel.app/).
 
+[Apresentação no Canva](https://canva.link/jpl80ekn16fkeoh)
+
 A aplicação abre com um exemplo de **seleção de fornecedores** já carregado, que pode ser personalizado. Também é possível iniciar um cenário vazio do zero ou gerenciar e importar cenários. A interface recalcula ideais, desvios, S, R, Q, C1, C2 e o conjunto de compromisso em tempo real, mostrando as fórmulas com os valores substituídos.
 
 ## Como rodar
